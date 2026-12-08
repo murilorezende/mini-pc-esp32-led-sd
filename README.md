@@ -401,3 +401,9 @@ Um framebuffer colorido da tela inteira (320x240x2 bytes = 150 KB) não cabe na 
 - jogos: 128x64, ampliado 2,5 vezes (320x160), com faixas coloridas em cima e embaixo.
 
 A cada quadro, o `show()` compara com o quadro anterior e reenvia só as colunas que mudaram em cada faixa de 8 linhas. Essas colunas são ampliadas e coloridas na hora. As rotinas que fazem isso, e o raycasting do Dungeon 3D, usam o emissor `@micropython.viper`, que gera código nativo, para ficarem rápidas.
+
+---
+
+## Link do Projeto no YouTube
+
+Link do projeto pronto em: <https://youtu.be/gOpSlnFYQfc>
